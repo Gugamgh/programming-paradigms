@@ -1,0 +1,7 @@
+# Build output (Code::Blocks recreates these when you build)
+bin/
+obj/
+
+# Code::Blocks personal/editor files (open tabs, dependency cache)
+*.layout
+*.depend
