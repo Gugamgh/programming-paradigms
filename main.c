@@ -1,23 +1,23 @@
 #include <stdio.h>
-#include "Classes/Non-Generics/IntStack/IntStack.h"
+#include "Classes/Classes.h"
 
 int main(void)
 {
-    IntStack s;
-    IntStackNew(&s);
+    Stack s;
+    StackNew(&s, sizeof(int), NULL);
 
     for (int i = 0; i < 5; i++)
     {
-        IntStackPush(&s, i);
+        StackPush(&s, &i);
     }
 
-    while (!IntStackIsEmpty(&s))
+    while (!StackIsEmpty(&s))
     {
-        printf("%d\n", IntStackTop(&s));
-        IntStackPop(&s);
+        printf("%d\n", *(int *)StackTop(&s));
+        StackPop(&s);
     }
 
-    IntStackDispose(&s);
+    StackDispose(&s);
 
     return 0;
 }

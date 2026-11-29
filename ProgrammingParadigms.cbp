@@ -31,6 +31,11 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
+		<Unit filename="Classes/Classes.h" />
+		<Unit filename="Classes/Generics/Stack/Stack.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/Stack/Stack.h" />
 		<Unit filename="Classes/Non-Generics/IntStack/IntStack.c">
 			<Option compilerVar="CC" />
 		</Unit>
