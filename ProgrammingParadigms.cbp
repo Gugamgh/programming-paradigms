@@ -32,10 +32,42 @@
 			<Add option="-Wall" />
 		</Compiler>
 		<Unit filename="Classes/Classes.h" />
+		<Unit filename="Classes/Generics/Deque/Deque.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/Deque/Deque.h" />
+		<Unit filename="Classes/Generics/HashMap/HashMap.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/HashMap/HashMap.h" />
+		<Unit filename="Classes/Generics/HashSet/HashSet.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/HashSet/HashSet.h" />
+		<Unit filename="Classes/Generics/List/List.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/List/List.h" />
+		<Unit filename="Classes/Generics/Map/Map.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/Map/Map.h" />
+		<Unit filename="Classes/Generics/PriorityQueue/PriorityQueue.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/PriorityQueue/PriorityQueue.h" />
+		<Unit filename="Classes/Generics/Queue/Queue.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/Queue/Queue.h" />
 		<Unit filename="Classes/Generics/Stack/Stack.c">
 			<Option compilerVar="CC" />
 		</Unit>
 		<Unit filename="Classes/Generics/Stack/Stack.h" />
+		<Unit filename="Classes/Generics/Vector/Vector.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Classes/Generics/Vector/Vector.h" />
 		<Unit filename="Classes/Non-Generics/IntStack/IntStack.c">
 			<Option compilerVar="CC" />
 		</Unit>
