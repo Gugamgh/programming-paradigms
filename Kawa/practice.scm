@@ -50,22 +50,32 @@
 ;; 7. (my-length lst) -> length of the list, without using length
 ;;    (my-length '(a b c)) => 3
 (define (my-length lst)
-  'implement-me!)
+  (if (null? lst)
+  0
+  (+ 1 (my-length (cdr lst)))))
 
 ;; 8. (sum-list lst) -> sum of the list's elements, using recursion
 ;;    (sum-list '(1 2 3 4)) => 10
 (define (sum-list lst)
-  'implement-me!)
+  (if (null? lst)
+  0
+  (+ (car lst) (sum-list (cdr lst)))))
 
 ;; 9. (count-occ x lst) -> how many times x appears in the list
 ;;    (count-occ 2 '(1 2 3 2 2)) => 3
 (define (count-occ x lst)
-  'implement-me!)
+  (if (null? lst)
+  0
+  (let ((y (car lst)))
+  (cond ((= x y) (+ 1 (count-occ x (cdr lst))))
+        (else (count-occ x (cdr lst)))))))
 
 ;; 10. (my-append a b) -> join two lists, without using append
 ;;     (my-append '(1 2) '(3 4)) => (1 2 3 4)
 (define (my-append a b)
-  'implement-me!)
+  (if (null? a)
+  b
+    (cons (car a) (my-append (cdr a) b))))
 
 
 ;; ---------- Part 4: map / apply / lambda (no recursion!) ----------
