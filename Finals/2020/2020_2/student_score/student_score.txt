@@ -1,0 +1,42 @@
+<studentScore>: 
+// int result = 0;
+    SP = SP - 4
+    M[SP] = 0;
+// short scores[4];
+    SP = SP - 8
+// if ((Student*)(course->students[studentIndex]->name)->addScores((void*)scores, 4) >= 40) {
+        R1 = M[SP + 20] //load studentIndex
+        R2 = M[SP + 16] //course
+        R2 = R2 + 8     //students
+        R2 = M[R2]
+        R1 = R1 * 14    //size of student struct
+        R2 = R2 + R1    //students[studentIndex]
+        R2 = M[R2]      // name
+        R2 = R2 + 10    //address of addScores
+        SP = SP - 8     //for Parameters
+        R3 = SP + 8     //scores
+        M[SP] = R3
+        M[SP + 4] = 4
+        R2 = M[R2]     //addScores
+        CALL R2
+        SP = SP + 8    //clean up after Parameters
+        BLT RV 40 PC + 40 // 10 * 4
+
+// result += scores[0] * course->credits;
+        R1 = M[SP + 8] // result
+        R2 =.2 M[SP] //SCORES[0]
+        R3 = SP + 16
+        R3 = M[R3] // course
+        R4 = R3 + 2 // address of credits
+        R4 =.2 M[R4] // credits
+        R5 = R2 * R4 
+        R1 = R1 + R5  
+        M[SP + 8] = R1  // PUSH IN result
+// } else { result = defaultScore;}
+    R2 = M[SP + 24] // defaultScore
+    M[SP + 8] = R2 // PUSH IN result
+// return result;
+    R1 = M[SP + 8]
+    RV = R1 // return VALUE IS short
+    SP = SP + 12 
+    RET 
