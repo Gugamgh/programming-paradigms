@@ -18,7 +18,7 @@ bool PathEq(const Path& actual, const Path& expected) {
   return actual == expected;
 }
 
-void PathEqMsg(char* message, const Path& actual, const Path& expected) {
+void PathEqMsg(char* message, size_t, const Path& actual, const Path& expected) {
   std::ostringstream expectedOutput;
   std::ostringstream actualOutput;
   expectedOutput << expected;
