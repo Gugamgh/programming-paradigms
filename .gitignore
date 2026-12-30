@@ -5,3 +5,14 @@ obj/
 # Code::Blocks personal/editor files (open tabs, dependency cache)
 *.layout
 *.depend
+
+# Course library (copied from 2026-main, not our code)
+gl/
+
+# Six-degrees IMDB data (~200MB, course material)
+Homework/02-six-degrees/data/
+
+# Homework build output
+*.o
+Homework/*/rsg
+Homework/*/run_tests
